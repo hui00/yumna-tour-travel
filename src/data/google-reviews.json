@@ -4,8 +4,15 @@
   "googleMapsUri": "https://maps.google.com/?cid=5763681205503779421&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "rating": 5,
   "reviewCount": 11,
-  "updatedAt": "2026-12-21T11:28:32.594Z",
+  "updatedAt": "2026-12-28T12:45:38.796Z",
   "reviews": [
+    {
+      "author": "dania gush",
+      "rating": 5,
+      "date": "a week ago",
+      "text": "Muhajir is an excellent tour guide! We contacted him very late at night to arrange a 24-hour trip for the following day, and his response was immediate.\n\nHe organized a wonderful tour around Lombok and provided us with hotel recommendations. Thanks to him, we had the opportunity to discover the true charm of Lombok and the beauty of the Gili Islands, even in such a short time.\n\nWe highly recommend that anyone visiting Indonesia, especially Muslim travelers visiting Bali, take the time to explore Lombok with Muhajir.\n\nThank you, Muhajir, for your hospitality, professionalism, and for making our short visit such a memorable experience!",
+      "uri": "https://www.google.com/maps/contrib/115633700146545931595/reviews"
+    },
     {
       "author": "Mesut S.",
       "rating": 5,
@@ -33,13 +40,6 @@
       "date": "11 months ago",
       "text": "Great",
       "uri": "https://www.google.com/maps/contrib/108766195018087589828/reviews"
-    },
-    {
-      "author": "dania gush",
-      "rating": 5,
-      "date": "in the last week",
-      "text": "Muhajir is an excellent tour guide! We contacted him very late at night to arrange a 24-hour trip for the following day, and his response was immediate.\n\nHe organized a wonderful tour around Lombok and provided us with hotel recommendations. Thanks to him, we had the opportunity to discover the true charm of Lombok and the beauty of the Gili Islands, even in such a short time.\n\nWe highly recommend that anyone visiting Indonesia, especially Muslim travelers visiting Bali, take the time to explore Lombok with Muhajir.\n\nThank you, Muhajir, for your hospitality, professionalism, and for making our short visit such a memorable experience!",
-      "uri": "https://www.google.com/maps/contrib/115633700146545931595/reviews"
     }
   ]
 }
